@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "type": "video",
+    "image_url": "",
+    "video_url": "https://www.youtube.com/watch?v=Am5jXFdfayg&list=RDAm5jXFdfayg&start_radio=1",
+    "name": "Video testimonial",
+    "testimonial": "Video testimonial",
+    "display_order": 0,
+    "card_bg_color": "#ffffff",
+    "card_border_radius": 24,
+    "card_shadow": true,
+    "media_height": 260,
+    "media_border_radius": 24,
+    "name_color": "#1f2933",
+    "name_font_size": 22,
+    "role_color": "#4b5563",
+    "role_font_size": 15,
+    "text_color": "#4b5563",
+    "text_font_size": 14
+  },
+  {
+    "id": 2,
+    "type": "image",
+    "image_url": "http://localhost:3000/uploads/1764254307448-317531932.jpeg",
+    "video_url": "",
+    "name": "Test",
+    "testimonial": "khw bvclihsbcv;isudrvcnosdruivcnisDRucfnbsDIucb",
+    "display_order": 1,
+    "card_bg_color": "#ffffff",
+    "card_border_radius": 24,
+    "card_shadow": true,
+    "media_height": 260,
+    "media_border_radius": 24,
+    "name_color": "#1f2933",
+    "name_font_size": 22,
+    "role_color": "#4b5563",
+    "role_font_size": 15,
+    "text_color": "#4b5563",
+    "text_font_size": 14
+  }
+]

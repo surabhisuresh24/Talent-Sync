@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1764229464070,
+    "title": "",
+    "type": "image",
+    "image": "http://localhost:3000/uploads/1764230805535-67554175.png",
+    "video_url": "",
+    "display_order": 2,
+    "orientation": "landscape",
+    "width": 400,
+    "height": 225,
+    "featured": true,
+    "title_font_size": 18,
+    "title_color": "#ffffff",
+    "title_bold": true,
+    "title_italic": false,
+    "title_underline": false
+  },
+  {
+    "id": 1764229464417,
+    "title": "",
+    "type": "image",
+    "image": "http://localhost:3000/uploads/1764230812976-537070483.jpeg",
+    "video_url": "",
+    "display_order": 3,
+    "orientation": "portrait",
+    "width": 300,
+    "height": 400,
+    "featured": true,
+    "title_font_size": 18,
+    "title_color": "#ffffff",
+    "title_bold": true,
+    "title_italic": false,
+    "title_underline": false
+  }
+]

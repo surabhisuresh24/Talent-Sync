@@ -1,0 +1,125 @@
+{
+  "logo_url": "http://localhost:3000/uploads/1763997730209-981316655.png",
+  "logo_width": 240,
+  "logo_height": 240,
+  "background_image": "",
+  "background_image_desktop": "http://localhost:3000/uploads/1763556467828-680854263.png",
+  "background_image_mobile": "http://localhost:3000/uploads/1764006740396-259758272.png",
+  "nav_items": [
+    {
+      "id": "why",
+      "label": "Why Join Us",
+      "targetId": "why-join-us"
+    },
+    {
+      "id": "nav-1763962019645",
+      "label": "Glimpse of Lakshya",
+      "targetId": "",
+      "href": ""
+    },
+    {
+      "id": "nav-1763962033711",
+      "label": "Core Values",
+      "targetId": "",
+      "href": ""
+    },
+    {
+      "id": "nav-1763962038468",
+      "label": "Meet our Leader",
+      "targetId": "",
+      "href": ""
+    },
+    {
+      "id": "nav-1763962041050",
+      "label": "Perks & Benefits",
+      "targetId": "",
+      "href": ""
+    },
+    {
+      "id": "nav-1763962051932",
+      "label": "Life at Lakshya",
+      "targetId": "",
+      "href": ""
+    },
+    {
+      "id": "nav-1763962061954",
+      "label": "Join Us",
+      "targetId": "",
+      "href": ""
+    },
+    {
+      "id": "nav-1763962069387",
+      "label": "Know More About Us",
+      "targetId": "",
+      "href": ""
+    },
+    {
+      "id": "nav-1763998589253",
+      "label": "Opening Statement",
+      "targetId": "",
+      "href": ""
+    }
+  ],
+  "title": "Grow your career with India’s No.1 Commerce Institute",
+  "title_highlight": "No.1",
+  "title_highlight_bg": "#ffcf3c",
+  "title_highlight_text_color": "#FFFFFF",
+  "subtitle": "Where Excellence is a Way of Life",
+  "search_placeholder": "Explore jobs",
+  "search_description": "34 Opportunities available to be a maximiser.",
+  "cta_text": "Explore jobs",
+  "cta_link": "#jobs",
+  "title_style": {
+    "fontFamily": "system",
+    "fontSize": 50,
+    "fontWeight": "bold",
+    "italic": false,
+    "color": "#003057"
+  },
+  "title_highlight_style": {
+    "fontFamily": "system",
+    "fontSize": 35,
+    "fontWeight": "bold",
+    "italic": false,
+    "color": "#002b4f"
+  },
+  "subtitle_style": {
+    "fontFamily": "system",
+    "fontSize": 20,
+    "fontWeight": "normal",
+    "italic": false,
+    "color": "#003057"
+  },
+  "cta_style": {
+    "fontFamily": "system",
+    "fontSize": 14,
+    "fontWeight": "bold",
+    "italic": false,
+    "color": "#003a65"
+  },
+  "search_placeholder_style": {
+    "fontFamily": "system",
+    "fontSize": 16,
+    "fontWeight": "normal",
+    "italic": false,
+    "color": "#ffffff"
+  },
+  "search_description_style": {
+    "fontFamily": "system",
+    "fontSize": 14,
+    "fontWeight": "normal",
+    "italic": false,
+    "color": "#003057"
+  },
+  "nav_item_style": {
+    "fontFamily": "Montserrat SemiBold Regular",
+    "fontSize": 20,
+    "fontWeight": "normal",
+    "italic": false,
+    "color": "#000000"
+  },
+  "logo_align": "left",
+  "nav_align": "left",
+  "content_align": "left",
+  "search_bar_max_width": 820
+}

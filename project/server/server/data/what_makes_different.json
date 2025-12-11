@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1764048072504,
+    "title": "Growth That Matters",
+    "subtitle": "Take ownership, and build skills that prepare you for tomorrow.",
+    "description": "A clear path for growth—whether you want to deepen expertise or step into leadership—your full potential, this is the place for you",
+    "image_url": "http://localhost:3000/uploads/1764048286589-114279108.png",
+    "image_external_url": "",
+    "video_url": "",
+    "video_external_url": "",
+    "display_order": 0
+  },
+  {
+    "id": 1764051500200,
+    "title": "A Culture of Care",
+    "subtitle": "An open, respectful, and inclusive workplace where people look out for one another.",
+    "description": "A strong “One Lakshya” spirit—we celebrate wins together and support each other through challenges.",
+    "image_url": "http://localhost:3000/uploads/1764051497577-862916889.png",
+    "image_external_url": "",
+    "video_url": "",
+    "video_external_url": "",
+    "display_order": 1
+  },
+  {
+    "id": 1764051575033,
+    "title": "Rewards That Recognize You",
+    "subtitle": "Competitive pay and benefits designed to support not just you, but also your family.",
+    "description": "Meaningful recognition for your contributions because every effort counts.",
+    "image_url": "http://localhost:3000/uploads/1764051545204-303162521.png",
+    "image_external_url": "",
+    "video_url": "",
+    "video_external_url": "",
+    "display_order": 2
+  },
+  {
+    "id": 1764051575045,
+    "title": "Purpose You Can Believe In",
+    "subtitle": "Be part of an organization that changes lives by shaping careers and futures.",
+    "description": "Be part of an organization that changes lives by shaping careers and futures.\n",
+    "image_url": "http://localhost:3000/uploads/1764051573115-536604893.png",
+    "image_external_url": "",
+    "video_url": "",
+    "video_external_url": "",
+    "display_order": 3
+  },
+  {
+    "id": 1764051639635,
+    "title": "Belonging & Community",
+    "subtitle": "An environment where every individual feels they belong, no matter their background.",
+    "description": "Shared values that go beyond business—integrity, care, and commitment to people.",
+    "image_url": "http://localhost:3000/uploads/1764051620777-561632430.png",
+    "image_external_url": "",
+    "video_url": "",
+    "video_external_url": "",
+    "display_order": 4
+  },
+  {
+    "id": 1764051639649,
+    "title": "A Future You Can Trust",
+    "subtitle": "An environment where every individual feels they belong, no matter their background.",
+    "description": "Shared values that go beyond business—integrity, care, and commitment to people.",
+    "image_url": "http://localhost:3000/uploads/1764051637204-242688205.png",
+    "image_external_url": "",
+    "video_url": "",
+    "video_external_url": "",
+    "display_order": 5
+  }
+]

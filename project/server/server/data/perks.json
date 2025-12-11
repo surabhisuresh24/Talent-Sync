@@ -1,0 +1,91 @@
+[
+  {
+    "id": 1764148319667,
+    "title": "New Perk",
+    "description": "At Lakshya, leadership is built on trust, dedication, and shared growth. Most of our leaders have been growing with us for over 15 year",
+    "icon_name": "Briefcase",
+    "icon": "http://localhost:3000/uploads/1764149787770-114978790.png",
+    "display_order": 1,
+    "title_style": {
+      "fontFamily": "system",
+      "fontSize": 16,
+      "fontWeight": "bold",
+      "italic": false,
+      "color": "#003057"
+    },
+    "description_style": {
+      "fontFamily": "system",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#003057"
+    },
+    "icon_size": 200
+  },
+  {
+    "id": 1764150290045,
+    "title": "New Perk",
+    "description": "At Lakshya, leadership is built on trust, dedication, and shared growth. Most of our leaders have been growing with us for over 15 year",
+    "icon": "http://localhost:3000/uploads/1764150299820-384247585.png",
+    "display_order": 2,
+    "title_style": {
+      "fontFamily": "system",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#003057"
+    },
+    "description_style": {
+      "fontFamily": "system",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#003057"
+    },
+    "icon_size": 200
+  },
+  {
+    "id": 1764150309071,
+    "title": "New Perk",
+    "description": "At Lakshya, leadership is built on trust, dedication, and shared growth. Most of our leaders have been growing with us for over 15 year",
+    "icon": "http://localhost:3000/uploads/1764150321080-503314018.png",
+    "display_order": 3,
+    "title_style": {
+      "fontFamily": "system",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#003057"
+    },
+    "description_style": {
+      "fontFamily": "system",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#003057"
+    },
+    "icon_size": 200
+  },
+  {
+    "id": 1764150327813,
+    "title": "New Perk",
+    "description": "At Lakshya, leadership is built on trust, dedication, and shared growth. Most of our leaders have been growing with us for over 15 year",
+    "icon": "http://localhost:3000/uploads/1764150337547-967349778.png",
+    "display_order": 4,
+    "title_style": {
+      "fontFamily": "system",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#003057"
+    },
+    "description_style": {
+      "fontFamily": "system",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#003057"
+    },
+    "icon_size": 200
+  }
+]

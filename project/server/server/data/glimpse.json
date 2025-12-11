@@ -1,0 +1,75 @@
+[
+  {
+    "id": 1764055497796,
+    "title": "New Card",
+    "description": "",
+    "image": "http://localhost:3000/uploads/1764060509355-988373673.png",
+    "display_order": 0,
+    "overlay_style": {
+      "fontFamily": "system",
+      "fontSize": 12,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#ffffff"
+    },
+    "card_width": 80,
+    "card_height": 350,
+    "label1": "Today's Lakshyan",
+    "label2": "Today's Lakshyan",
+    "image_url": "http://localhost:3000/uploads/1764063930078-501606615.png",
+    "image_external_url": "",
+    "video_url": "",
+    "video_external_url": "",
+    "left_heading_line1": "Today's Lakshyan",
+    "left_heading_line2": "Tomorrow's Leader",
+    "left_body": "Join a dynamic crew driven by passion and purpose. If you thrive in a high-octane, ever-evolving environment…"
+  },
+  {
+    "id": 1764066294143,
+    "title": "New Card",
+    "description": "",
+    "left_heading_line1": "Explore he Voice",
+    "left_heading_line2": "Todays Talent",
+    "left_body": "Join a dynamic crew driven by passion and purpose. If you thrive in a high-octane, ever-evolving environment…",
+    "label1": "",
+    "label2": "",
+    "image_url": "",
+    "image_external_url": "",
+    "video_url": "http://localhost:3000/uploads/1764068249310-208738161.mp4",
+    "video_external_url": "",
+    "overlay_style": {
+      "fontFamily": "system",
+      "fontSize": 12,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#ffffff"
+    },
+    "card_width": 80,
+    "card_height": 350,
+    "display_order": 1
+  },
+  {
+    "id": 1764071150314,
+    "title": "New Card",
+    "description": "",
+    "left_heading_line1": "Inspiring &",
+    "left_heading_line2": "Growth-Focused",
+    "left_body": "At Learnfluence, we’re building a culture where curiosity thrives and ideas matter.\nJoin a team that values innovation, collaboration, and continuous learning.\nHere, you’ll work on meaningful projects that create real impact for learners.\nGrow your skills, shape the future of education, and build a career you’re proud of.",
+    "label1": "Explore the voice",
+    "label2": "Lakshyan Talent",
+    "image_url": "http://localhost:3000/uploads/1764071147660-941363445.jpeg",
+    "image_external_url": "",
+    "video_url": "",
+    "video_external_url": "",
+    "overlay_style": {
+      "fontFamily": "system",
+      "fontSize": 12,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#ffffff"
+    },
+    "card_width": 80,
+    "card_height": 350,
+    "display_order": 2
+  }
+]

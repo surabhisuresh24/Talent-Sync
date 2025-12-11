@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1764248373075,
+    "title": "",
+    "content": "",
+    "image": "http://localhost:3000/uploads/1764248388928-679593106.png",
+    "video_url": "",
+    "type": "image",
+    "orientation": "landscape",
+    "width": 350,
+    "height": 250,
+    "published_date": "2025-11-27T12:59:33.061Z",
+    "is_published": true
+  },
+  {
+    "id": 1764250046502,
+    "title": "",
+    "content": "",
+    "image": "",
+    "video_url": "http://localhost:3000/uploads/1764250067631-47119397.mp4",
+    "type": "video",
+    "orientation": "landscape",
+    "width": 350,
+    "height": 350,
+    "published_date": "2025-11-27T13:27:26.479Z",
+    "is_published": true
+  }
+]

@@ -1,0 +1,94 @@
+[
+  {
+    "id": 1764140760087,
+    "name": "Yadhu Krishnan P S",
+    "title": "",
+    "bio": "",
+    "image": "http://localhost:3000/uploads/1764147518316-133984430.png",
+    "display_order": 0,
+    "designation": "CEO",
+    "department": "IIC Lashya",
+    "message_title": "Empowering you. Everyday",
+    "message": "At Lakshya, leadership is built on trust, dedication, and shared growth. Most of our leaders have been growing with us for over 15 years, shaping Lakshya’s journey with their vision and commitment. They are not just guiding the institute; they are the real face of Lakshya, inspiring teams and empowering every step we take toward success.",
+    "name_style": {
+      "fontFamily": "system",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#003057"
+    },
+    "designation_style": {
+      "fontFamily": "system",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#003057"
+    },
+    "department_style": {
+      "fontFamily": "system",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#003057"
+    },
+    "message_title_style": {
+      "fontFamily": "system",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#003057"
+    },
+    "message_style": {
+      "fontFamily": "system",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#003057"
+    }
+  },
+  {
+    "id": 1764143211719,
+    "name": "Keerthi",
+    "designation": "CRM Product OWER",
+    "department": "IT ",
+    "message_title": "Empowering you. Everyday",
+    "message": "At Lakshya, leadership is built on trust, dedication, and shared growth. Most of our leaders have been growing with us for over 15 years, shaping Lakshya’s journey with their vision and commitment. They are not just guiding the institute; they are the real face of Lakshya, inspiring teams and empowering every step we take toward success.",
+    "image": "http://localhost:3000/uploads/1764147453297-751780601.png",
+    "display_order": 1,
+    "name_style": {
+      "fontFamily": "system",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#003057"
+    },
+    "designation_style": {
+      "fontFamily": "system",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#003057"
+    },
+    "department_style": {
+      "fontFamily": "system",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#003057"
+    },
+    "message_title_style": {
+      "fontFamily": "system",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#003057"
+    },
+    "message_style": {
+      "fontFamily": "system",
+      "fontSize": 16,
+      "fontWeight": "normal",
+      "italic": false,
+      "color": "#003057"
+    }
+  }
+]

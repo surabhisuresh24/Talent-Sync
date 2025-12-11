@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "",
+    "image": "http://localhost:3000/uploads/1764244109115-368649630.png",
+    "type": "image",
+    "video_url": "",
+    "orientation": "landscape",
+    "featured": true,
+    "display_order": 0
+  },
+  {
+    "id": 2,
+    "title": "",
+    "image": "http://localhost:3000/uploads/1764244999450-516335785.jpeg",
+    "type": "image",
+    "video_url": "",
+    "orientation": "portrait",
+    "featured": true,
+    "display_order": 1
+  },
+  {
+    "id": 3,
+    "title": "",
+    "image": "http://localhost:3000/uploads/1764244982095-151578503.jpeg",
+    "type": "image",
+    "video_url": "",
+    "orientation": "portrait",
+    "featured": true,
+    "display_order": 2
+  },
+  {
+    "id": 5,
+    "title": "",
+    "image": "http://localhost:3000/uploads/1764245043071-425099230.jpg",
+    "type": "image",
+    "video_url": "",
+    "orientation": "landscape",
+    "featured": true,
+    "display_order": 4
+  },
+  {
+    "id": 6,
+    "title": "",
+    "image": "http://localhost:3000/uploads/1764245052343-750771184.jpg",
+    "type": "image",
+    "video_url": "",
+    "orientation": "landscape",
+    "featured": true,
+    "display_order": 5
+  },
+  {
+    "id": 7,
+    "title": "",
+    "image": "http://localhost:3000/uploads/1764245057399-497655252.JPG",
+    "type": "image",
+    "video_url": "",
+    "orientation": "landscape",
+    "featured": true,
+    "display_order": 6
+  },
+  {
+    "id": 8,
+    "title": "",
+    "image": "http://localhost:3000/uploads/1764245064469-108966427.JPG",
+    "type": "image",
+    "video_url": "",
+    "orientation": "portrait",
+    "featured": true,
+    "display_order": 7
+  }
+]
